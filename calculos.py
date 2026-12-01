@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 
 CATEGORIAS = ["Arriendo", "Comida", "Transporte", "Copias/Materiales", "Salud", "Otros"]
-SEMANAS = 5
+SEMANAS = 6
 
 
 def crear_matriz():
